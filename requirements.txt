@@ -1,0 +1,10 @@
+# ReconCraft requirements
+
+# External tools required (must be installed on system)
+subfinder
+masscan
+nmap
+theHarvester
+
+# Python version (recommended)
+python3 >= 3.8
